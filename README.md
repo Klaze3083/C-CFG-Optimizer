@@ -109,12 +109,4 @@ Sample `test.c` is included in `datasets/`. It contains deliberate dead assignme
 
 ## Project Context
 
-Built as part of **CS3xx: Programming Paradigms and Pragmatics** under **Dr. Jagpreet Singh** at IIT Ropar.
-
-Datasets targeted: [SV-COMP](https://sv-comp.sosy-lab.org/) and [IBM CodeNet](https://github.com/IBM/Project_CodeNet).
-
----
-
-## License
-
-MIT License — see [LICENSE](LICENSE) for details.
+Built as part of **CS202: Programming Paradigms and Pragmatics** under **Dr. Jagpreet Singh** at IIT Ropar.
